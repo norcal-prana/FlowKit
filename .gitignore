@@ -1,0 +1,52 @@
+# ----------------------------------------------------------------------
+# GLOBAL IGNORING RULES FOR WORKFLOW-AUTOMATION-TOOLS REPO
+# ----------------------------------------------------------------------
+
+# 1. PYTHON VIRTUAL ENVIRONMENTS
+# Ignore the virtual environment directory named 'venv' in any sub-directory.
+# Each project should have its own environment, and these shouldn't be tracked.
+venv/
+
+# 2. PYTHON COMPILED/RUNTIME FILES
+# Compiled Python files
+__pycache__/
+*.pyc
+*.pyd
+*.pyo
+
+# IDE/Editor temporary files
+# Ignore common editor swap and backup files
+*~
+*.swp
+
+# 3. OPERATING SYSTEM / TEMP FILES
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# macOS
+.DS_Store
+
+# 4. CONFIGURATION AND LOGS
+# Ignore sensitive and temporary config files
+# The script relies on .env, but it should generally be ignored to prevent committing secrets.
+.env
+*.log
+
+# 5. TEMPORARY WORKSPACES
+# The script creates temporary Perforce and Git directories in the OS temp folder,
+# but if the user runs the script locally and creates temp files in the root, ignore them.
+*temp*/
+*tmp*/
+*.tmp
+
+# 6. EXTERNAL/INSTALLATION FILES (Python)
+# Python distribution/package files
+dist/
+build/
+*.egg-info/
+.pytest_cache/
+htmlcov/
+.nox/
