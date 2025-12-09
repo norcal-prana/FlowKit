@@ -1,0 +1,4 @@
+python-dotenv>=1.0.0
+requests>=2.28.0
+box-sdk-gen>=1.15.0
+smartsheet-python-sdk>=3.0.5

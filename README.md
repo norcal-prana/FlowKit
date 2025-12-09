@@ -11,6 +11,7 @@ Each tool is maintained in its own dedicated sub-directory and includes platform
 | Tool Name | Directory | Description | Status |
 | :--- | :--- | :--- | :--- |
 | **GitForce Sync** | [`GitForce-Sync/`](./GitForce-Sync) | Facilitates bi-directional synchronization of file changes between **GitLab** commits and **Perforce (P4)** changelists. | **Active** |
+| **Smartsheet Exporter** | [`smartsheet-exporter/`](./smartsheet-exporter) | Exports Smartsheet sheets to Excel format and automatically uploads them to Box folders with version management. | **Active** |
 
 ---
 
@@ -21,17 +22,20 @@ To use any tool in this repository, you should clone the entire repository and f
 ### 📁 Project Structure
 
 ```
-
 FlowKit/
 ├── GitForce-Sync/
 │   ├── gitforce_sync.py
 │   ├── setup_gitforce_env.sh
 │   ├── setup_gitforce_env.ps1
+│   ├── requirements.txt
 │   └── README.md  <-- Detailed setup and usage instructions for GitForce Sync
+├── smartsheet-exporter/
+│   ├── smartsheet_exporter.py
+│   ├── requirements.txt
+│   └── README.md  <-- Detailed setup and usage instructions for Smartsheet Exporter
 ├── .gitignore
 └── README.md    <-- THIS FILE (Index/TOC)
-
-````
+```
 
 ### 🔧 Setup Instructions
 
@@ -43,8 +47,10 @@ FlowKit/
 2.  **Navigate to the desired tool:**
     ```bash
     cd GitForce-Sync
+    # or
+    cd smartsheet-exporter
     ```
-3.  **Follow the local `README.md`:** Refer to the **`GitForce-Sync/README.md`** file for platform-specific installation, dependency setup, and usage examples.
+3.  **Follow the local `README.md`:** Each tool directory contains a **`README.md`** file with platform-specific installation, dependency setup, and usage examples.
 
 ---
 
